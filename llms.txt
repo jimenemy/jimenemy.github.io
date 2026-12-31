@@ -1,0 +1,39 @@
+# NovaBuild Studio — Free E-Commerce, Retail, EU Compliance & DNS Tools
+
+> Official hub for NovaBuild Studio (Belgium): 16 free, 100% browser-private utilities, 5 live zero-proxy Pay-Per-Event Apify APIs, and fixed-price €79 Shopify CSV cleanup & €29 print-ready shelf labels.
+
+## Main Pages
+- [NovaBuild Studio Directory](https://jimenemy.github.io/): Root overview of free tools, live Apify APIs, and fixed-price services.
+- [All-in-One Free Tools Hub (16 Pages)](https://jimenemy.github.io/novabuild-tools/): Complete browser-private suite for Shopify merchants, retail stores, EU SMBs, and agencies.
+- [Full Machine-Readable Reference (llms-full.txt)](https://jimenemy.github.io/llms-full.txt): Detailed descriptions of every tool, Apify Actor, and fixed-price service.
+
+## Free Browser-Private Tool Pages
+- [Shopify Product CSV Auditor & Safe Auto-Fixer](https://jimenemy.github.io/novabuild-tools/shopify-csv-fixer/): Detects Excel scientific-notation barcodes (5.41E+12), invalid EAN/GTIN check digits, duplicated -copy handles, broken compare-at prices, duplicate SKUs, and pasted Word CSS clutter.
+- [Free Google Shopping CSV Checker for Shopify (EN/NL)](https://jimenemy.github.io/novabuild-tools/google-shopping-csv-checker/): Audits Shopify product CSV exports locally for Google Shopping disapproval risks.
+- [Free Shopify SEO Title & Meta Description CSV Checker](https://jimenemy.github.io/novabuild-tools/shopify-seo-csv-checker/): Audits Shopify product CSVs for missing or overlong SEO titles, meta descriptions, duplicates, and missing image alt text.
+- [Fix Shopify CSV Image Download Errors (Guide)](https://jimenemy.github.io/novabuild-tools/shopify-csv-image-errors/): Step-by-step troubleshooting guide for Shopify Image Src download and getaddrinfo CSV import errors.
+- [Free Barcode & GTIN Checker (EAN-8, UPC-A, EAN-13, GTIN-14)](https://jimenemy.github.io/novabuild-tools/barcode-checker/): Browser-private GS1 check-digit validator that detects invalid barcodes, duplicates, and Excel-stripped leading zeros.
+- [Fix Shopify Duplicate & Blank SKU Errors (Guide)](https://jimenemy.github.io/novabuild-tools/shopify-sku-errors/): Step-by-step guide to fixing Shopify duplicate SKU warnings and "SKU can't be blank" errors.
+- [Free Shelf Label Price-List Checker & A4 Test Sheet (EN/NL)](https://jimenemy.github.io/novabuild-tools/shelf-labels/): Free true-size A4 printer test sheets (EN/NL, 5 cm ruler), CSV price-list checker, and old-vs-new price diff tool for €29 shelf labels.
+- [Free Supplier CSV to Shopify Converter (EN/NL)](https://jimenemy.github.io/novabuild-tools/supplier-csv-to-shopify/): Converts the first 5 supplier CSV products into clean Shopify draft CSVs while preserving SKU leading zeros.
+- [Stop Excel Dropping Leading Zeros in SKUs & Barcodes (Guide)](https://jimenemy.github.io/novabuild-tools/excel-leading-zeros-sku/): Power Query guide to prevent Excel from turning 000123 into 123 or EAN barcodes into 5.41E+12.
+- [Free QR Thank You Card Maker (EN/NL, A6 SVG)](https://jimenemy.github.io/novabuild-tools/qr-insert-card/): Create a personalised A6 thank you insert card with a working QR code and download a free watermarked SVG preview.
+- [Free Shopify URL Redirect CSV Maker & Loop Checker (EN/NL)](https://jimenemy.github.io/novabuild-tools/shopify-redirects/): Match removed product URLs to new Shopify paths, catching loops, duplicates, and reserved Shopify paths before CSV export.
+- [Belgian & EU Peppol BIS 3.0 UBL XML Invoice Validator](https://jimenemy.github.io/novabuild-tools/peppol-xml-validator/): Checks 14 basic EN 16931 / Peppol BIS Billing 3.0 points and previews UBL XML invoices.
+- [Bulk EU VAT, Belgian KBO Mod-97 & IBAN Validator](https://jimenemy.github.io/novabuild-tools/eu-vat-kbo-iban-validator/): Offline batch checksum validation, Peppol 0208/9925 ID conversion, and CSV export.
+- [AI Search (GEO) llms.txt & AI Crawler robots.txt Generator](https://jimenemy.github.io/novabuild-tools/llms-txt-generator/): Builds /llms.txt and AI crawler policies for ChatGPT Search, Perplexity, Claude, and Gemini.
+- [Email Deliverability SPF & DMARC DNS Record Generator](https://jimenemy.github.io/novabuild-tools/spf-dmarc-generator/): Generates RFC 7208 v=spf1 and v=DMARC1 TXT records with 10-lookup warnings.
+
+## Live Bulk Automation APIs (Apify Store — Zero Proxies, Pay-Per-Event)
+- [Shopify Catalog Health, Tech Stack & Pixel Auditor](https://apify.com/novabuild-studio/shopify-catalog-health-auditor)
+- [EU Peppol Directory Checker](https://apify.com/novabuild-studio/eu-peppol-directory-checker)
+- [AI Search (GEO) Readiness, llms.txt & AI Crawler Auditor](https://apify.com/novabuild-studio/ai-geo-llms-auditor)
+- [EU Public Tenders (TED) Search & Procurement Enricher](https://apify.com/novabuild-studio/eu-public-tenders-ted-enricher)
+- [Website GDPR, Cookie Consent, Legal & Security Header Auditor](https://apify.com/novabuild-studio/website-gdpr-cookie-security-auditor)
+
+## Paid Services (Fixed Price, No Subscription, Email-Only)
+- [NovaBuild Studio €79 Shopify Product Check (EN)](https://ixhysp-b1.myshopify.com/products/shopify-product-check)
+- [NovaBuild Studio €79 Shopify Product Check (NL)](https://ixhysp-b1.myshopify.com/nl/products/shopify-product-check)
+- [NovaBuild Studio €29 Print-Ready Shelf Labels (EN)](https://ixhysp-b1.myshopify.com/products/shelf-labels)
+- [NovaBuild Studio €29 Schapkaartjes uit je prijslijst (NL)](https://ixhysp-b1.myshopify.com/nl/products/shelf-labels)
+- Contact (email only): novabuildstudio@outlook.com
