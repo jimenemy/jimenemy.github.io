@@ -1,10 +1,10 @@
 # NovaBuild Studio — Free E-Commerce, Retail, EU Compliance & DNS Tools
 
-> Official hub for NovaBuild Studio (Belgium): 16 free, 100% browser-private utilities, 5 live zero-proxy Pay-Per-Event Apify APIs, and fixed-price €79 Shopify CSV cleanup & €29 print-ready shelf labels.
+> Official hub for NovaBuild Studio (Belgium): 17 free, 100% browser-private utilities, 5 live zero-proxy Pay-Per-Event Apify APIs, and fixed-price €79 Shopify CSV cleanup & €29 print-ready shelf labels.
 
 ## Main Pages
 - [NovaBuild Studio Directory](https://jimenemy.github.io/): Root overview of free tools, live Apify APIs, and fixed-price services.
-- [All-in-One Free Tools Hub (16 Pages)](https://jimenemy.github.io/novabuild-tools/): Complete browser-private suite for Shopify merchants, retail stores, EU SMBs, and agencies.
+- [All-in-One Free Tools Hub (17 Pages)](https://jimenemy.github.io/novabuild-tools/): Complete browser-private suite for Shopify merchants, retail stores, EU SMBs, and agencies.
 - [Full Machine-Readable Reference (llms-full.txt)](https://jimenemy.github.io/llms-full.txt): Detailed descriptions of every tool, Apify Actor, and fixed-price service.
 
 ## Free Browser-Private Tool Pages
@@ -19,6 +19,7 @@
 - [Stop Excel Dropping Leading Zeros in SKUs & Barcodes (Guide)](https://jimenemy.github.io/novabuild-tools/excel-leading-zeros-sku/): Power Query guide to prevent Excel from turning 000123 into 123 or EAN barcodes into 5.41E+12.
 - [Free QR Thank You Card Maker (EN/NL, A6 SVG)](https://jimenemy.github.io/novabuild-tools/qr-insert-card/): Create a personalised A6 thank you insert card with a working QR code and download a free watermarked SVG preview.
 - [Free Shopify URL Redirect CSV Maker & Loop Checker (EN/NL)](https://jimenemy.github.io/novabuild-tools/shopify-redirects/): Match removed product URLs to new Shopify paths, catching loops, duplicates, and reserved Shopify paths before CSV export.
+- [Free Etsy to Shopify CSV Converter & Checker (EN/NL)](https://jimenemy.github.io/novabuild-tools/etsy-to-shopify/): Validate EtsyListingsDownload.csv locally in your browser and export up to 10 clean Shopify draft products.
 - [Belgian & EU Peppol BIS 3.0 UBL XML Invoice Validator](https://jimenemy.github.io/novabuild-tools/peppol-xml-validator/): Checks 14 basic EN 16931 / Peppol BIS Billing 3.0 points and previews UBL XML invoices.
 - [Bulk EU VAT, Belgian KBO Mod-97 & IBAN Validator](https://jimenemy.github.io/novabuild-tools/eu-vat-kbo-iban-validator/): Offline batch checksum validation, Peppol 0208/9925 ID conversion, and CSV export.
 - [AI Search (GEO) llms.txt & AI Crawler robots.txt Generator](https://jimenemy.github.io/novabuild-tools/llms-txt-generator/): Builds /llms.txt and AI crawler policies for ChatGPT Search, Perplexity, Claude, and Gemini.

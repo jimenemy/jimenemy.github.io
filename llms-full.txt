@@ -33,7 +33,7 @@ All 5 public Actors run without residential/datacenter proxy costs and support A
 5. **Website GDPR, Cookie Consent, Legal & Security Header Auditor** — https://apify.com/novabuild-studio/website-gdpr-cookie-security-auditor
    Technical check (not legal advice) for 26 cookie consent banner tools, page-source trackers, legal links, accessibility basics, and 6 HTTP security headers.
 
-## 3. Free 100% Browser-Private Tools & Guides (16 Live Pages)
+## 3. Free 100% Browser-Private Tools & Guides (17 Live Pages)
 
 Hub: https://jimenemy.github.io/novabuild-tools/
 Privacy: Zero server uploads, zero cookies, zero analytics; all files stay on the user's device.
@@ -49,6 +49,7 @@ Privacy: Zero server uploads, zero cookies, zero analytics; all files stay on th
 - Stop Excel Dropping Leading Zeros in SKUs & Barcodes Guide: https://jimenemy.github.io/novabuild-tools/excel-leading-zeros-sku/
 - Free QR Thank You Card Maker (EN/NL, A6 SVG): https://jimenemy.github.io/novabuild-tools/qr-insert-card/
 - Free Shopify URL Redirect CSV Maker & Loop Checker (EN/NL): https://jimenemy.github.io/novabuild-tools/shopify-redirects/
+- Free Etsy to Shopify CSV Converter & Checker (EN/NL): https://jimenemy.github.io/novabuild-tools/etsy-to-shopify/
 - Belgian & EU Peppol BIS 3.0 UBL XML Invoice Validator: https://jimenemy.github.io/novabuild-tools/peppol-xml-validator/
 - Bulk EU VAT, Belgian KBO Mod-97 & IBAN Checker: https://jimenemy.github.io/novabuild-tools/eu-vat-kbo-iban-validator/
 - AI Search (GEO) llms.txt & AI Crawler robots.txt Generator: https://jimenemy.github.io/novabuild-tools/llms-txt-generator/
